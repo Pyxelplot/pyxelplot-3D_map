@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pyxelplot 3D view</title>
+<link rel="icon" href="/map-genre/logo.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/map-genre/"><img src="/map-genre/logo.png" alt="">Pyxelplot 3D</a>
+  <nav id="floors" aria-label="Floor"></nav>
+  <div><button id="top">Top view</button> <button id="reset">Reset view</button> <button id="names">Hide names</button> <a href="/map-genre/">Back to planner</a></div>
+</header>
+<main id="view"></main>
+<p id="hint">Drag to rotate · Scroll or pinch to zoom · Right-drag or two fingers to move</p>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
